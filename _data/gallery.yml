@@ -1,11 +1,13 @@
 
-- image: /assets/images/2026-11-26-dover-race-series-turkey-trot-a.jpg
+- image: /assets/images/2026-11-26-dover-race-series-turkey-trot-a-1200.jpg
+  image_base: /assets/images/2026-11-26-dover-race-series-turkey-trot-a
   title: "Dover Race Series: Turkey Trot"
   date: "2026-11-26"
   caption: "A look back at the 2026 Dover Turkey Trot."
   alt: "Dover Run Club members at the 2026 Dover Turkey Trot"
 
-- image: /assets/images/2026-11-26-dover-race-series-turkey-trot-b.jpg
+- image: /assets/images/2026-11-26-dover-race-series-turkey-trot-b-1200.jpg
+  image_base: /assets/images/2026-11-26-dover-race-series-turkey-trot-b
   title: "Dover Race Series: Turkey Trot"
   date: "2026-11-26"
   caption: "More from the 2026 Dover Turkey Trot."
